@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tv糯米短剧_短剧免费观看入口_短剧推荐合集</title>
+<meta name="description" content="tv糯米短剧提供免费短剧在线观看入口，精选都市、逆袭、甜宠、悬疑等热门短剧合集，每天更新，支持筛选与收藏。">
+<meta name="keywords" content="tv糯米短剧,短剧免费观看,短剧推荐,短剧合集,短剧在线观看">
+<meta name="theme-color" content="#2b1d4e">
+<link rel="canonical" href="https://www.tvnuomi.example/">
+<meta property="og:title" content="tv糯米短剧_短剧免费观看入口_短剧推荐合集">
+<meta property="og:description" content="tv糯米短剧精选热门短剧合集，免费观看、每日更新，分类清晰，手机端观看更流畅。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#6c3ce0;
+  --brand-dark:#2b1d4e;
+  --brand-soft:#efe9ff;
+  --accent:#ff6b8b;
+  --ink:#1e1a2b;
+  --ink-2:#4a4560;
+  --muted:#7c7791;
+  --line:#e5e1f0;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,29,78,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92%);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(108,60,224,.35);
+}
+.nav-menu{display:flex;align-items:center;gap:.2rem;list-style:none}
+.nav-menu a{
+  display:block;padding:.5rem .85rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-menu a.active{background:var(--brand);color:#fff}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff;place-items:center}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative;transition:.25s}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.25s}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 85% 0%,#4a2fa8 0%,#2b1d4e 55%,#1c1335 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,107,139,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffb3c4}
+.hero p.lead{margin-top:1rem;color:#ddd6f5;font-size:clamp(.95rem,1.6vw,1.08rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff8f66);color:#fff;box-shadow:0 10px 24px rgba(255,107,139,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,107,139,.45)}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#b6aede}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;color:var(--brand-dark);
+  border-radius:14px;padding:.6rem .95rem;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.4rem;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,107,139,.2)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.3rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.3;font-weight:800;color:var(--brand-dark)}
+.section-head p{margin-top:.65rem;color:var(--ink-2);font-size:.98rem}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d7c9ff}
+.feature-card h3{font-size:1.06rem;margin-bottom:.5rem;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.f-icon{
+  width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:1rem;flex:none;
+}
+.feature-card p{color:var(--ink-2);font-size:.92rem}
+
+/* filter / works */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.tag-btn{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.search-box input{border:none;outline:none;background:transparent;font-size:.9rem;width:min(190px,40vw);color:var(--ink)}
+.search-box input::placeholder{color:var(--muted)}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;opacity:1;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(43,29,78,.12)}
+.work-card.hide{display:none}
+.thumb{position:relative;aspect-ratio:4/3;background:var(--brand-soft);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.work-card:hover .thumb img{transform:scale(1.06)}
+.thumb .play{
+  position:absolute;right:10px;top:10px;background:rgba(43,29,78,.78);color:#fff;
+  font-size:.72rem;padding:.22rem .55rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.work-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.work-body h3{font-size:1rem;color:var(--brand-dark)}
+.work-body p{font-size:.86rem;color:var(--ink-2);flex:1}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.35rem}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap}
+.tags span{font-size:.72rem;background:var(--brand-soft);color:var(--brand);padding:.15rem .5rem;border-radius:999px}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  width:34px;height:34px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;
+  font-size:.9rem;color:var(--ink-2);transition:.2s;background:#fff;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.icon-btn.liked{color:var(--accent);border-color:var(--accent);background:#fff0f3}
+.icon-btn.saved{color:var(--brand);border-color:var(--brand);background:var(--brand-soft)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;transition:.22s}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news-item time{font-size:.78rem;color:var(--muted)}
+.news-item h3{font-size:1.02rem;margin:.45rem 0 .5rem;color:var(--brand-dark)}
+.news-item p{font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:860px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#cfc1ff;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s}
+details[open] summary::after{content:"−"}
+details p{margin-top:.7rem;font-size:.91rem;color:var(--ink-2)}
+
+/* footer */
+.site-footer{background:#1c1335;color:#c6bfe4;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:#a79fd0}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.site-footer a{font-size:.9rem;color:#b8b0dd;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.1rem;font-size:.82rem;color:#8f87ba;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(108,60,224,.4);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.4fr 1fr}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:560px}
+  .nav-toggle{display:grid}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:68px;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .8rem 1rem;box-shadow:0 14px 30px rgba(43,29,78,.08);
+    display:none;
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{border-radius:10px;padding:.7rem .9rem}
+}
+@media (max-width:640px){
+  body{font-size:15px}
+  .feature-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats b{font-size:1.15rem}
+  .works-grid{grid-template-columns:1fr 1fr;gap:.8rem}
+  .work-body{padding:.8rem}
+  .work-body h3{font-size:.92rem}
+}
+@media (max-width:420px){
+  .works-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="tv糯米短剧 首页">
+      <span class="logo-mark">糯米</span>
+      <span>tv糯米短剧</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMenu">
+      <span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#works">短剧合集</a></li>
+        <li><a href="#news">短剧资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>tv糯米短剧，把好剧装进你的手机</h1>
+        <p class="lead">tv糯米短剧是一站式短剧观看入口，聚合都市逆袭、甜宠日常、悬疑推理等热门题材。打开就能看，分类清晰，更新及时，通勤路上、午休间隙、睡前十分钟，都能找到适合自己的那一部短剧。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览短剧合集</a>
+          <a class="btn btn-ghost" href="#features">了解平台特色</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1200+</b><span>在架短剧剧目</span></div>
+          <div><b>12</b><span>细分题材分类</span></div>
+          <div><b>每日</b><span>更新上架节奏</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/tvnuomi-hero/900/680" width="900" height="680" loading="eager" alt="tv糯米短剧移动端观看界面展示，正在播放都市题材短剧">
+        <div class="hero-badge"><span class="dot"></span>今日更新 36 部</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Platform</span>
+        <h2>为什么大家选择 tv糯米短剧</h2>
+        <p>tv糯米短剧围绕“看得快、找得到、看得舒服”三件事打磨体验，从片源整理到播放交互都做了适配，让短剧观看这件事变得更简单。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3><span class="f-icon">⚡</span>即点即看，无漫长等待</h3>
+          <p>tv糯米短剧上的剧目均已完成剧集整理，点击即可进入播放，跳过繁琐的加载步骤，把碎片时间真正交给剧情本身。</p>
+        </article>
+        <article class="feature-card">
+          <h3><span class="f-icon">◈</span>题材齐全，分类清晰</h3>
+          <p>都市逆袭、甜宠日常、悬疑推理、年代情感、职场成长等题材独立成栏，配合标签筛选，几秒内就能锁定想看的短剧。</p>
+        </article>
+        <article class="feature-card">
+          <h3><span class="f-icon">◇</span>移动端优先的观看体验</h3>
+          <p>页面按手机屏幕重新排版，竖屏浏览不挤压、不溢出，横屏与平板同样顺滑，tv糯米短剧在各类设备上保持一致的清晰度。</p>
+        </article>
+        <article class="feature-card">
+          <h3><span class="f-icon">★</span>收藏与点赞，随时续看</h3>
+          <p>看到喜欢的短剧，点一下收藏就能留下记录；好剧也可以点赞，把反馈传递出去，方便之后从收藏夹里快速回到剧情。</p>
+        </article>
+        <article class="feature-card">
+          <h3><span class="f-icon">◐</span>每日更新，紧跟热度</h3>
+          <p>tv糯米短剧保持每日上架节奏，热门新剧第一时间归入对应题材，配合资讯栏目介绍看点，不用再四处翻找。</p>
+        </article>
+        <article class="feature-card">
+          <h3><span class="f-icon">◉</span>资讯与短剧同步更新</h3>
+          <p>除了剧集本身，平台还整理短剧行业动态与题材解析，帮助观众理解剧情走向、了解幕后故事，看得更有意思。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Collections</span>
+        <h2>热门短剧合集精选</h2>
+        <p>以下剧目由 tv糯米短剧编辑团队按题材与热度整理，可按标签筛选，也可使用搜索框快速定位关键词。收藏与点赞都会实时反馈。</p>
+      </div>
+
+      <div class="tools">
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="都市">都市逆袭</button>
+        <button class="tag-btn" data-filter="甜宠">甜宠日常</button>
+        <button class="tag-btn" data-filter="悬疑">悬疑推理</button>
+        <button class="tag-btn" data-filter="年代">年代情感</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索剧名或题材" aria-label="搜索短剧">
+        </label>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-tags="都市" data-title="逆风起飞的人生第二幕">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/nuomi-a1/600/450" width="600" height="450" loading="lazy" alt="都市逆袭短剧《逆风起飞的人生第二幕》海报，主角站在城市天台">
+            <span class="play">已完结 · 80集</span>
+          </div>
+          <div class="work-body">
+            <h3>逆风起飞的人生第二幕</h3>
+            <p>被轻视的普通职员在三十岁后重拾专业，用一次次选择证明自己，节奏紧凑的都市逆袭短剧代表作。</p>
+            <div class="work-meta">
+              <div class="tags"><span>都市</span><span>逆袭</span></div>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞 逆风起飞的人生第二幕" title="点赞">👍 <i>128</i></button>
+                <button class="icon-btn js-save" aria-label="收藏 逆风起飞的人生第二幕" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="甜宠" data-title="便利店里的第八个甜点">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/nuomi-a2/600/450" width="600" height="450" loading="lazy" alt="甜宠日常短剧《便利店里的第八个甜点》海报，夜间便利店内两人对话">
+            <span class="play">连载中 · 45集</span>
+          </div>
+          <div class="work-body">
+            <h3>便利店里的第八个甜点</h3>
+            <p>深夜便利店的常客与店员，因为一份限定甜点熟悉起来。细腻自然的生活流甜宠短剧，适合睡前观看。</p>
+            <div class="work-meta">
+              <div class="tags"><span>甜宠</span><span>生活流</span></div>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞 便利店里的第八个甜点" title="点赞">👍 <i>96</i></button>
+                <button class="icon-btn js-save" aria-label="收藏 便利店里的第八个甜点" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="悬疑" data-title="十三号楼的第七层">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/nuomi-a3/600/450" width="600" height="450" loading="lazy" alt="悬疑推理短剧《十三号楼的第七层》海报，昏暗走廊尽头的房门">
+            <span class="play">已完结 · 60集</span>
+          </div>
+          <div class="work-body">
+            <h3>十三号楼的第七层</h3>
+            <p>一封匿名信把三位陌生人聚到老楼里，每集揭露一层真相。悬疑推理题材，线索前置，反转收束利落。</p>
+            <div class="work-meta">
+              <div class="tags"><span>悬疑</span><span>推理</span></div>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞 十三号楼的第七层" title="点赞">👍 <i>154</i></button>
+                <button class="icon-btn js-save" aria-label="收藏 十三号楼的第七层" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="年代" data-title="老信箱里的春天">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/nuomi-a4/600/450" width="600" height="450" loading="lazy" alt="年代情感短剧《老信箱里的春天》海报，老式居民楼前的绿色信箱">
+            <span class="play">已完结 · 52集</span>
+          </div>
+          <div class="work-body">
+            <h3>老信箱里的春天</h3>
+            <p>上世纪八十年代的小城，两代人的书信往来串起一段漫长的等待。年代质感扎实，情感克制动人。</p>
+            <div class="work-meta">
+              <div class="tags"><span>年代</span><span>情感</span></div>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞 老信箱里的春天" title="点赞">👍 <i>87</i></button>
+                <button class="icon-btn js-save" aria-label="收藏 老信箱里的春天" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="都市" data-title="我的简历有点甜">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/nuomi-a5/600/450" width="600" height="450" loading="lazy" alt="都市职场短剧《我的简历有点甜》海报，办公室内年轻职员整理简历">
+            <span class="play">连载中 · 38集</span>
+          </div>
+          <div class="work-body">
+            <h3>我的简历有点甜</h3>
+            <p>职场新人在一次次面试与项目中成长，同时收获意外的默契。都市逆袭与轻喜元素结合，轻松耐看。</p>
+            <div class="work-meta">
+              <div class="tags"><span>都市</span><span>职场</span></div>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞 我的简历有点甜" title="点赞">👍 <i>73</i></button>
+                <button class="icon-btn js-save" aria-label="收藏 我的简历有点甜" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="悬疑" data-title="雨夜第七个访客">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/nuomi-a6/600/450" width="600" height="450" loading="lazy" alt="悬疑推理短剧《雨夜第七个访客》海报，雨夜窗边的剪影">
+            <span class="play">已完结 · 66集</span>
+          </div>
+          <div class="work-body">
+            <h3>雨夜第七个访客</h3>
+            <p>暴雨困住一座民宿，七位旅客各有秘密。悬疑短剧以密室思维推进，适合一口气连看。</p>
+            <div class="work-meta">
+              <div class="tags"><span>悬疑</span><span>密室</span></div>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞 雨夜第七个访客" title="点赞">👍 <i>201</i></button>
+                <button class="icon-btn js-save" aria-label="收藏 雨夜第七个访客" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的短剧，换个关键词或点击“全部”看看。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2>短剧资讯与题材观察</h2>
+        <p>tv糯米短剧同步整理行业动态与题材趋势，帮助观众了解近期上新节奏、热门题材变化与幕后故事。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-22">2026年12月22日</time>
+          <h3>都市逆袭题材热度回升，短剧叙事更贴近现实</h3>
+          <p>近期多部都市逆袭短剧进入 tv糯米短剧热度前列。与早期的强冲突套路不同，新一批作品更关注职场细节与人物动机，观众反馈剧情“接地气、有共鸣”。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-19">2026年12月19日</time>
+          <h3>甜宠日常短剧为何适合睡前观看</h3>
+          <p>时长集中在三五分钟一集，节奏轻缓、情绪起伏小，甜宠日常类短剧成为夜间观看的主要选择。平台数据显示，晚十点后的播放峰值多集中在生活流甜宠内容。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-15">2026年12月15日</time>
+          <h3>悬疑推理短剧的“前三十秒原则”</h3>
+          <p>悬疑题材讲究线索管理。业内普遍认为开场三十秒内必须给出一个明确悬念，之后每集结尾再抛出新钩子。tv糯米短剧的悬疑专区已按这一逻辑筛选题材标签。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-10">2026年12月10日</time>
+          <h3>年代情感短剧美术细节成评分关键</h3>
+          <p>从搪瓷杯到老式自行车，年代情感短剧的真实感往往由道具与场景决定。观众对细节的敏感度明显提升，制作方也开始在场景还原上投入更多精力。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-06">2026年12月6日</time>
+          <h3>竖屏短剧的观看习惯正在改变</h3>
+          <p>竖屏观看已经成为短剧的主要消费方式。为适配这一习惯，tv糯米短剧对剧集封面比例、字幕位置与按钮尺寸都做了针对性调整，减少误触与遮挡。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>题材标签筛选成为短剧发现的主要方式</h3>
+          <p>相比漫无目的浏览，越来越多用户习惯先用标签缩小范围，再用搜索精确查找。平台建议创作者在剧集信息中准确填写题材标签，方便作品被正确推荐。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 tv糯米短剧 的常见问题</h2>
+        <p>以下是观众在使用过程中最常提出的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>tv糯米短剧的剧集多久更新一次？</summary>
+          <p>tv糯米短剧保持每日更新节奏，新上架剧集会在当日归入对应题材分类，并同步出现在合集列表中。连载中的短剧按制作进度陆续补齐集数，页面会标注“连载中”或“已完结”。</p>
+        </details>
+        <details>
+          <summary>如何快速找到想看的短剧题材？</summary>
+          <p>可以在“热门短剧合集”板块使用标签筛选，例如都市、甜宠、悬疑、年代；也可以直接在搜索框中输入剧名或题材关键词，页面会即时过滤出匹配结果。两个功能可以配合使用。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞会保留吗？</summary>
+          <p>收藏与点赞属于前端状态记录，在当前浏览会话中会即时改变按钮样式与数字，方便你确认操作是否生效。刷新页面后状态会重置，属于正常的浏览行为。</p>
+        </details>
+        <details>
+          <summary>在手机上观看会不会卡顿或排版错乱？</summary>
+          <p>tv糯米短剧采用移动端优先的响应式布局，页面会按屏幕宽度自动调整网格列数与字号，图片按容器等比缩放，避免横向滚动与内容溢出。平板与横屏设备同样可以正常浏览。</p>
+        </details>
+        <details>
+          <summary>资讯栏目和剧集之间有对应关系吗？</summary>
+          <p>有。资讯栏目围绕短剧行业的题材趋势、叙事方法与观看习惯展开，与合集板块的剧目分类相互呼应，帮助你理解某类短剧为什么受欢迎、适合在什么场景观看。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>tv糯米短剧</h4>
+        <p>tv糯米短剧致力于整理优质短剧合集，提供清晰的题材分类、便捷的搜索与筛选，以及适配手机端的观看体验，让每一次打开都有新的发现。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#works">短剧合集</a></li>
+          <li><a href="#news">短剧资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#works">都市逆袭短剧</a></li>
+          <li><a href="#works">甜宠日常短剧</a></li>
+          <li><a href="#works">悬疑推理短剧</a></li>
+          <li><a href="#works">年代情感短剧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 tv糯米短剧 版权所有</span>
+      <span>短剧免费观看入口 · 短剧推荐合集 · 每日更新</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"tv糯米短剧",
+      "url":"https://www.tvnuomi.example/",
+      "description":"tv糯米短剧提供免费短剧在线观看入口，精选都市、逆袭、甜宠、悬疑等热门短剧合集，每天更新，支持筛选与收藏。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.tvnuomi.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"tv糯米短剧",
+      "url":"https://www.tvnuomi.example/",
+      "logo":"https://www.tvnuomi.example/logo.png",
+      "description":"短剧合集整理与推荐平台"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navMenu=document.getElementById('navMenu');
+  navToggle.addEventListener('click',function(){
+    var open=navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  navMenu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav-menu a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var i=btn.querySelector('i');
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(i.textContent,10)||0;
+      i.textContent=liked?n+1:n-1;
+      showToast(liked?'已点赞，感谢你的反馈':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★':'☆';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  var cards=[].slice.call(document.querySelectorAll('#worksGrid .work-card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var filterBtns=[].slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var title=card.getAttribute('data-title')||'';
+      var text=(tags+' '+title+' '+card.querySelector('p').textContent).toLowerCase();
+      var matchFilter=(currentFilter==='all'||tags.indexOf(currentFilter)>-1);
+      var matchKw=(kw===''||text.indexOf(kw)>-1);
+      if(matchFilter&&matchKw){card.classList.remove('hide');shown++;}
+      else{card.classList.add('hide');}
+    });
+    emptyTip.hidden=shown>0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input',applyFilter);
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
